@@ -1,1 +1,1 @@
-This is the expense tracker documentation.
+Welcome to the Expense Tracker
