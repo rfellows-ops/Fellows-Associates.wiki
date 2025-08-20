@@ -7,3 +7,5 @@ modules in this application include:
 * Smoking Tracker (ready)
 * Event Tracker (in Development)
 * Expense Tracker (in Development
+
+## English to Thai Tutor (in Planning)
