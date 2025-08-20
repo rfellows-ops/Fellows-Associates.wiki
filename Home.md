@@ -1,6 +1,6 @@
 # Welcome to the Fellows & Associates wiki!
 
-This is where I keep the documentation and help for my various applications that I have worked on and developed over time.
+This is where I keep the documentation and help for the various applications that I am either working on or have been developed.
 
 ## HabitHalo
 modules in this application include:
@@ -8,4 +8,4 @@ modules in this application include:
 * Event Tracker (in Development)
 * Expense Tracker (in Development
 
-## English to Thai Tutor "**(Planning Phase)**"
+## English to Thai Tutor *(Planning Phase)*
