@@ -2,7 +2,7 @@
 
 This is where I keep the documentation and help for the various applications that I am either working on or have been developed.
 
-## HabitHalo
+## HabitHalo *(Work In Progress)*
 modules in this application include:
 * Smoking Tracker (ready)
 * Event Tracker (in Development)
