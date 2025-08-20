@@ -8,4 +8,4 @@ modules in this application include:
 * Event Tracker (in Development)
 * Expense Tracker (in Development
 
-## English to Thai Tutor (in Planning)
+## English to Thai Tutor **(Planning Phase)**
