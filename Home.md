@@ -9,3 +9,4 @@ modules in this application include:
 * Expense Tracker (in Development
 
 ## English to Thai Tutor *(Planning Phase)*
+## Hua Hin Restaurant and Services Guide *(Planning Phase)*
