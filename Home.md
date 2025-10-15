@@ -1,6 +1,6 @@
 # Welcome to the Fellows & Associates wiki!
 
-This is where we keep the documentation and help for the various applications that we am either working on or have been developed.
+_This is where we keep the documentation and help for the various applications that we am either working on or have been developed._
 ---
 ### HabitHalo *(Work In Progress)*
 modules in this application include:
